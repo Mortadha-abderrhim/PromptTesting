@@ -64,7 +64,7 @@ Return a json dictionary with the following structure:
 The final feedback to provide to the student.
 Start by first congratulating the student on completing the draft.
 Second, acknowledge the most important feedback that the student did exceptionally well, in a list format starting with ✅.
-Third, introduce the most important and urgent (from a learning point of view) feedbacks in a checklist format starting with []. 
-Finish by providing a concise one item advice relevant to what the student lacked most to help the student develop long-term writing skills such as agency, writing strategies, and metacognitive awareness, not just improve the current essay.
+Third, introduce the most important and urgent (from a learning point of view) negative feedback, focus on one single issue.
+Prioritize the most critical issue in the negative feedback respecting the following order of priority: 1) Content 2) Structure 3) Appropriateness of Language 4) Language Accuracy. Make it concise and do not give away explicit edits, revisions, and examples.
 </output>
 
